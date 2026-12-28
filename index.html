@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Himanshu Srivastava | Java Full Stack Developer</title>
+    <meta name="description" content="Senior software engineer with 8+ years building Java and Spring Boot microservices, KYC and payment integrations, and React front ends for banking and cloud." />
+    <meta name="theme-color" content="#0b1219" />
+    <script>
+      // Runs before first paint so the page never flashes the wrong theme.
+      (function () {
+        var theme
+        try { theme = localStorage.getItem('theme') } catch (e) {}
+        if (theme !== 'light' && theme !== 'dark') theme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+        document.documentElement.dataset.theme = theme
+        if (theme === 'light') document.querySelector('meta[name="theme-color"]').content = '#f3f6f9'
+      })()
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Himanshu Srivastava | Java Full Stack Developer" />
+    <meta property="og:description" content="8+ years building Java and Spring Boot microservices, KYC and payment integrations, and React front ends for banking and cloud." />
+    <meta property="og:image" content="__SITE_URL__/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
