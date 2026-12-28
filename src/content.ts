@@ -19,7 +19,7 @@ export const profile = {
   lastName: 'Srivastava',
   role: 'Java full stack developer',
   intro:
-    'Senior software engineer with 8+ years of experience building scalable Java and Spring Boot microservices for banking, financial services and cloud platforms. I deliver secure KYC, payment and third-party API integrations, cloud-native services on AWS, and the React front ends that use them.',
+    'Senior software engineer with 8+ years of experience building scalable Java and Spring Boot microservices for banking, financial services and cloud platforms. I deliver secure KYC, payment and third-party API integrations, cloud-native services on AWS, and the React front-end that use them.',
   location: 'Noida, India',
   email: 'himanshusrivastava2210@gmail.com',
   linkedin: 'https://www.linkedin.com/in/himanshusrivastava2210/',
